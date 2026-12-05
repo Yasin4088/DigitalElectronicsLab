@@ -38,8 +38,10 @@ module Aludec(input [2:0] aluop,input [5:0] funct,output reg [3:0] ctrl);
   end
 endmodule
 
-module mips_core #(parameter EXT=0)(input clk,rst,input [4:0] dbg_sel,
-  output [31:0] pc,instr,dbg_data,output done);
+module mips_core_observe #(parameter EXT=0)(input clk,rst,input [4:0] dbg_sel,
+  output [31:0] pc,instr,dbg_data,output done,
+  output [31:0] srca,signimm,aluresult,
+  output regwrite, output [3:0] alu_ctrl);
   wire [31:0] a,rd2,imm,y; wire rw,signext,zero;
   wire [2:0] aluop; wire [3:0] ctrl;
   assign done=(pc>=(EXT?32'd40:32'd16));
@@ -47,6 +49,20 @@ module mips_core #(parameter EXT=0)(input clk,rst,input [4:0] dbg_sel,
   maindec #(.EXT(EXT)) u_main(instr[31:26],rw,signext,aluop);
   Aludec u_dec(aluop,instr[5:0],ctrl);
   assign imm=signext?{{16{instr[15]}},instr[15:0]}:{16'b0,instr[15:0]};
-  regfile u_rf(clk,rst,rw&&!done,instr[25:21],instr[20:16],instr[20:16],dbg_sel,y,a,rd2,dbg_data);
+  regfile u_rf(clk,rst,regwrite,instr[25:21],instr[20:16],instr[20:16],dbg_sel,y,a,rd2,dbg_data);
   alu u_alu(a,imm,ctrl,y,zero);
+  assign srca=a;
+  assign signimm=imm;
+  assign aluresult=y;
+  assign regwrite=rw && !done && !rst;
+  assign alu_ctrl=ctrl;
+endmodule
+
+// Preserve the original seven-port interface for existing Testbenches.
+module mips_core #(parameter EXT=0)(input clk,rst,input [4:0] dbg_sel,
+  output [31:0] pc,instr,dbg_data,output done);
+  mips_core_observe #(.EXT(EXT)) u_core(
+    .clk(clk), .rst(rst), .dbg_sel(dbg_sel),
+    .pc(pc), .instr(instr), .dbg_data(dbg_data), .done(done),
+    .srca(), .signimm(), .aluresult(), .regwrite(), .alu_ctrl());
 endmodule

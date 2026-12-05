@@ -1,0 +1,1 @@
+-wto "5243783e2c7e44fb98a7fef2fe06ba52" --incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "unisims_ver" -L "unimacro_ver" -L "secureip" --snapshot "tb_fpga_observe_ext_behav" "xil_defaultlib.tb_fpga_observe_ext" "xil_defaultlib.glbl" -log "elaborate.log" 

@@ -1,7 +1,7 @@
 Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
 -----------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2018.3 (win64) Build 2405991 Thu Dec  6 23:38:27 MST 2018
-| Date         : Sat Dec  5 15:36:08 2026
+| Date         : Sat Dec  5 20:22:48 2026
 | Host         : Wyx-4088 running 64-bit major release  (build 9200)
 | Command      : report_utilization -file fpga_top_utilization_synth.rpt -pb fpga_top_utilization_synth.pb
 | Design       : fpga_top
@@ -30,13 +30,13 @@ Table of Contents
 +-------------------------+------+-------+-----------+-------+
 |        Site Type        | Used | Fixed | Available | Util% |
 +-------------------------+------+-------+-----------+-------+
-| Slice LUTs*             |  504 |     0 |     20800 |  2.42 |
-|   LUT as Logic          |  504 |     0 |     20800 |  2.42 |
+| Slice LUTs*             |  416 |     0 |     20800 |  2.00 |
+|   LUT as Logic          |  416 |     0 |     20800 |  2.00 |
 |   LUT as Memory         |    0 |     0 |      9600 |  0.00 |
-| Slice Registers         |  638 |     0 |     41600 |  1.53 |
-|   Register as Flip Flop |  638 |     0 |     41600 |  1.53 |
+| Slice Registers         |  510 |     0 |     41600 |  1.23 |
+|   Register as Flip Flop |  510 |     0 |     41600 |  1.23 |
 |   Register as Latch     |    0 |     0 |     41600 |  0.00 |
-| F7 Muxes                |  126 |     0 |     16300 |  0.77 |
+| F7 Muxes                |   94 |     0 |     16300 |  0.58 |
 | F8 Muxes                |   31 |     0 |      8150 |  0.38 |
 +-------------------------+------+-------+-----------+-------+
 * Warning! The Final LUT count, after physical optimizations and full implementation, is typically lower. Run opt_design after synthesis, if not already completed, for a more realistic count.
@@ -55,7 +55,7 @@ Table of Contents
 | 0     |            _ |       Reset |            - |
 | 0     |          Yes |           - |            - |
 | 0     |          Yes |           - |          Set |
-| 638   |          Yes |           - |        Reset |
+| 510   |          Yes |           - |        Reset |
 | 0     |          Yes |         Set |            - |
 | 0     |          Yes |       Reset |            - |
 +-------+--------------+-------------+--------------+
@@ -90,7 +90,7 @@ Table of Contents
 +-----------------------------+------+-------+-----------+-------+
 |          Site Type          | Used | Fixed | Available | Util% |
 +-----------------------------+------+-------+-----------+-------+
-| Bonded IOB                  |   15 |     0 |       170 |  8.82 |
+| Bonded IOB                  |   25 |     0 |       170 | 14.71 |
 | Bonded IPADs                |    0 |     0 |         2 |  0.00 |
 | PHY_CONTROL                 |    0 |     0 |         5 |  0.00 |
 | PHASER_REF                  |    0 |     0 |         5 |  0.00 |
@@ -146,18 +146,18 @@ Table of Contents
 +----------+------+---------------------+
 | Ref Name | Used | Functional Category |
 +----------+------+---------------------+
-| FDCE     |  638 |        Flop & Latch |
-| LUT6     |  346 |                 LUT |
-| MUXF7    |  126 |               MuxFx |
-| LUT3     |   98 |                 LUT |
-| LUT5     |   83 |                 LUT |
+| FDCE     |  510 |        Flop & Latch |
+| LUT6     |  266 |                 LUT |
+| LUT3     |   97 |                 LUT |
+| MUXF7    |   94 |               MuxFx |
+| LUT5     |   74 |                 LUT |
 | LUT2     |   36 |                 LUT |
+| LUT4     |   34 |                 LUT |
 | MUXF8    |   31 |               MuxFx |
-| LUT4     |   31 |                 LUT |
 | CARRY4   |   24 |          CarryLogic |
-| OBUF     |    8 |                  IO |
-| IBUF     |    7 |                  IO |
+| OBUF     |   23 |                  IO |
 | LUT1     |    2 |                 LUT |
+| IBUF     |    2 |                  IO |
 | BUFG     |    1 |               Clock |
 +----------+------+---------------------+
 
