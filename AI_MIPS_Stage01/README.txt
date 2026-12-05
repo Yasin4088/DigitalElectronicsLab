@@ -1,0 +1,8 @@
+第一阶段参考工程（Verilog HDL，Vivado 2018.3）
+1. 新建 RTL Project，Part 选择 xc7a35tftg256-1；工程路径使用英文。
+2. Add Sources > Add or create design sources，加入 rtl/stage1.v；Add or create simulation sources 加入 sim/tb_stage1.v。每次在 Simulation Sources 中右键相应 tb 模块 Set as Top，再 Run Simulation > Run Behavioral Simulation。Run All，Zoom Fit，必要时在 Scope 展开 dut，选信号 Add to Wave，Restart 后 Run All。
+3. 仿真顶层依次 tb_pc、tb_im、tb_regfile、tb_alu、tb_dm、tb_fetch、tb_mips_base、tb_mips_ext；后两者具有寄存器断言。建议以十六进制显示总线。ALU、DM 和 CPU 的 RTL 图：选择相应模块作为设计顶层，Run Synthesis > Open Synthesized Design > Schematic；设计逻辑结构也可用 Open Elaborated Design。综合后独立 ALU/DM 需暂时移除 FPGA 专用 XDC。
+4. FPGA：设计顶层设 fpga_top（EXT=1 为扩展程序；基础版把 fpga_top 参数默认值改成 0 并重新生成）。加入 constraints/fpga_top.xdc。云端自定义 FPGA 使用专用 CLK、RST，输入连接编号 0..4 对应 dbg_sel[0..4]，输出编号 0,1,4,5,6,7,8,9 对应 led[0..7]。连接五位输入和八位 LED，按低位到高位配线。确认 CLK/RST 物理映射、复位高有效及 I/O 电平与板卡一致；若不同，修改顶层复位极性和 XDC。页面时钟设置为 1 MHz 或更低，XDC 约束 1 MHz；若提高频率须更新约束。复位置 1，运行时置 0，基础 4 个上升沿、扩展 10 个上升沿后停在 done。dbg_sel 输入为寄存器编号，LED 表示低 8 位，注意不能证明全 32 位结果。
+5. Run Synthesis、Run Implementation；记录 Report Utilization、Report Timing Summary 的实测值（WNS/TNS、是否满足约束）。Settings > Bitstream 勾选 -bin_file，Generate Bitstream，上传 .bin 到云端“烧写 FPGA”，运行实验并截图；导出实验模型备份。
+6. MARS：打开 asm/instruction_table.asm，F3 Assemble，观察 Text Segment 的 Code；不要运行该文件（包含跳转和访存，仅用于编码）。base.asm、extended.asm 可 F3/F5 执行，查看寄存器。默认 .text 地址 0x00400000；CPU 无跳转的这两个程序从 PC=0 装入，机器码不受重定位影响。File > Dump Memory，选 .text 与 Hexadecimal Text。命令行示例：java -jar Mars4_5.jar a np dump .text HexText base.hex base.asm。
+7. 已实际用提供的 MARS 4.5 汇编全部 34 条表内指令（另加一个目标标签处的 nop），并运行两个 CPU 测试程序；asm 下 result 为 MARS 实际输出。当前环境没有 Vivado/Verilog 仿真器，未执行 HDL 仿真、综合、布局布线或远程板卡操作。报告中的 HDL 波形预期与硬件结果为待验证项。

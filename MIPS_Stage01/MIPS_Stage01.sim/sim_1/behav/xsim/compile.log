@@ -1,0 +1,4 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lenovo/Desktop/MIPS/MIPS_Stage1/PC_Register/PC_Register.srcs/sources_1/new/IM.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module im
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lenovo/Desktop/MIPS/MIPS_Stage1/PC_Register/PC_Register.srcs/sim_1/new/IM_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_im
