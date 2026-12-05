@@ -24,7 +24,7 @@ else
 fi
 export LD_LIBRARY_PATH
 
-HD_PWD='C:/Users/lenovo/Desktop/MIPS/MIPS_Stage1/PC_Register/PC_Register.runs/synth_1'
+HD_PWD='C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.runs/synth_1'
 cd "$HD_PWD"
 
 HD_LOG=runme.log
@@ -40,4 +40,4 @@ EAStep()
      fi
 }
 
-EAStep vivado -log im.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source im.tcl
+EAStep vivado -log fpga_top.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source fpga_top.tcl

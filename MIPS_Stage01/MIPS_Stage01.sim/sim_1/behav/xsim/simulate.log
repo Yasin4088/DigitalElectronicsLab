@@ -1,3 +1,4 @@
 Vivado Simulator 2018.3
 Time resolution is 1 ps
-$finish called at time : 100 ns : File "C:/Users/lenovo/Desktop/MIPS/MIPS_Stage1/PC_Register/PC_Register.srcs/sim_1/new/PC_tb.v" Line 35
+BASE PASS
+$finish called at time : 61 ns : File "C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.srcs/sim_1/new/MIPS_Base_tb.v" Line 10

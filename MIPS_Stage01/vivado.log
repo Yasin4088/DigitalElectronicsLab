@@ -1,0 +1,709 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Sat Dec  5 14:31:44 2026
+# Process ID: 40812
+# Current directory: C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent37320 C:\Users\lenovo\Desktop\VivadoProject\MIPS_Stage01\MIPS_Stage01.xpr
+# Log file: C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/vivado.log
+# Journal file: C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.xpr
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Xilinx/Vivado/2018.3/data/ip'.
+update_compile_order -fileset sources_1
+close [ open C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.srcs/sources_1/new/Regfile.v w ]
+add_files C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.srcs/sources_1/new/Regfile.v
+update_compile_order -fileset sources_1
+set_property top regfile [current_fileset]
+update_compile_order -fileset sources_1
+reset_run synth_1
+launch_runs synth_1 -jobs 4
+[Sat Dec  5 14:39:11 2026] Launched synth_1...
+Run output will be captured here: C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.runs/synth_1/runme.log
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.srcs/sim_1/new/Regfile_tb.v w ]
+add_files -fileset sim_1 C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.srcs/sim_1/new/Regfile_tb.v
+update_compile_order -fileset sim_1
+set_property top tb_regfile [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+update_compile_order -fileset sim_1
+launch_simulation
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_regfile' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj tb_regfile_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.srcs/sources_1/new/Regfile.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module regfile
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.srcs/sim_1/new/Regfile_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_regfile
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.sim/sim_1/behav/xsim'
+Vivado Simulator 2018.3
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2018.3/bin/unwrapped/win64.o/xelab.exe -wto 5243783e2c7e44fb98a7fef2fe06ba52 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_regfile_behav xil_defaultlib.tb_regfile xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.regfile
+Compiling module xil_defaultlib.tb_regfile
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_regfile_behav
+
+****** Webtalk v2018.3 (64-bit)
+  **** SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+  **** IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+    ** Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+
+source C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.sim/sim_1/behav/xsim/xsim.dir/tb_regfile_behav/webtalk/xsim_webtalk.tcl -notrace
+INFO: [Common 17-206] Exiting Webtalk at Sat Dec  5 14:41:11 2026...
+run_program: Time (s): cpu = 00:00:00 ; elapsed = 00:00:06 . Memory (MB): peak = 906.598 ; gain = 0.000
+INFO: [USF-XSim-69] 'elaborate' step finished in '6' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_regfile_behav -key {Behavioral:sim_1:Functional:tb_regfile} -tclbatch {tb_regfile.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+source tb_regfile.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+$finish called at time : 52 ns : File "C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.srcs/sim_1/new/Regfile_tb.v" Line 8
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_regfile_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:02 ; elapsed = 00:00:10 . Memory (MB): peak = 923.965 ; gain = 17.367
+close [ open C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.srcs/sources_1/new/ALU.v w ]
+add_files C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.srcs/sources_1/new/ALU.v
+update_compile_order -fileset sources_1
+set_property top ALU [current_fileset]
+update_compile_order -fileset sources_1
+set_property top alu [current_fileset]
+update_compile_order -fileset sources_1
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.runs/synth_1
+
+launch_runs synth_1 -jobs 4
+[Sat Dec  5 14:47:30 2026] Launched synth_1...
+Run output will be captured here: C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.runs/synth_1/runme.log
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.srcs/sim_1/new/ALU_tb.v w ]
+add_files -fileset sim_1 C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.srcs/sim_1/new/ALU_tb.v
+update_compile_order -fileset sim_1
+set_property top tb_alu [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+update_compile_order -fileset sim_1
+launch_simulation
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_alu' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj tb_alu_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.srcs/sources_1/new/ALU.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module alu
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.srcs/sim_1/new/ALU_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_alu
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.sim/sim_1/behav/xsim'
+Vivado Simulator 2018.3
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2018.3/bin/unwrapped/win64.o/xelab.exe -wto 5243783e2c7e44fb98a7fef2fe06ba52 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_alu_behav xil_defaultlib.tb_alu xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.alu
+Compiling module xil_defaultlib.tb_alu
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_alu_behav
+
+****** Webtalk v2018.3 (64-bit)
+  **** SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+  **** IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+    ** Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+
+source C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.sim/sim_1/behav/xsim/xsim.dir/tb_alu_behav/webtalk/xsim_webtalk.tcl -notrace
+INFO: [Common 17-206] Exiting Webtalk at Sat Dec  5 14:49:22 2026...
+INFO: [USF-XSim-69] 'elaborate' step finished in '4' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_alu_behav -key {Behavioral:sim_1:Functional:tb_alu} -tclbatch {tb_alu.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+source tb_alu.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+$finish called at time : 140 ns : File "C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.srcs/sim_1/new/ALU_tb.v" Line 10
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_alu_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:02 ; elapsed = 00:00:07 . Memory (MB): peak = 983.172 ; gain = 40.258
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.runs/synth_1
+
+launch_runs synth_1 -jobs 4
+[Sat Dec  5 14:54:44 2026] Launched synth_1...
+Run output will be captured here: C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.runs/synth_1/runme.log
+open_run synth_1 -name synth_1
+Design is defaulting to impl run constrset: constrs_1
+Design is defaulting to synth run part: xc7a35tftg256-1
+INFO: [Netlist 29-17] Analyzing 26 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2018.3
+INFO: [Device 21-403] Loading part xc7a35tftg256-1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1234.086 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+open_run: Time (s): cpu = 00:00:08 ; elapsed = 00:00:06 . Memory (MB): peak = 1432.656 ; gain = 445.145
+set_property IOSTANDARD LVCMOS33 [get_ports [list {a[31]} {a[30]} {a[29]} {a[28]} {a[27]} {a[26]} {a[25]} {a[24]} {a[23]} {a[22]} {a[21]} {a[20]} {a[19]} {a[18]} {a[17]} {a[16]} {a[15]} {a[14]} {a[13]} {a[12]} {a[11]} {a[10]} {a[9]} {a[8]} {a[7]} {a[6]} {a[5]} {a[4]} {a[3]} {a[2]} {a[1]} {a[0]}]]
+set_property IOSTANDARD LVCMOS33 [get_ports [list {b[31]} {b[30]} {b[29]} {b[28]} {b[27]} {b[26]} {b[25]} {b[24]} {b[23]} {b[22]} {b[21]} {b[20]} {b[19]} {b[18]} {b[17]} {b[16]} {b[15]} {b[14]} {b[13]} {b[12]} {b[11]} {b[10]} {b[9]} {b[8]} {b[7]} {b[6]} {b[5]} {b[4]} {b[3]} {b[2]} {b[1]} {b[0]}]]
+set_property IOSTANDARD LVCMOS33 [get_ports [list {ctrl[3]} {ctrl[2]} {ctrl[1]} {ctrl[0]}]]
+set_property IOSTANDARD LVCMOS33 [get_ports [list {y[31]} {y[30]} {y[29]} {y[28]} {y[27]} {y[26]} {y[25]} {y[24]} {y[23]} {y[22]} {y[21]} {y[20]} {y[19]} {y[18]} {y[17]} {y[16]} {y[15]} {y[14]} {y[13]} {y[12]} {y[11]} {y[10]} {y[9]} {y[8]} {y[7]} {y[6]} {y[5]} {y[4]} {y[3]} {y[2]} {y[1]} {y[0]}]]
+set_property is_loc_fixed true [get_ports [list  {a[31]} {a[30]} {a[29]} {a[28]} {a[27]} {a[26]} {a[25]} {a[24]} {a[23]} {a[22]} {a[21]} {a[20]} {a[19]} {a[18]} {a[17]} {a[16]} {a[15]} {a[14]} {a[13]} {a[12]} {a[11]} {a[10]} {a[9]} {a[8]} {a[7]} {a[6]} {a[5]} {a[4]} {a[3]} {a[2]} {a[1]} {a[0]}]]
+set_property is_loc_fixed true [get_ports [list  {b[31]} {b[30]} {b[29]} {b[28]} {b[27]} {b[26]} {b[25]} {b[24]} {b[23]} {b[22]} {b[21]} {b[20]} {b[19]} {b[18]} {b[17]} {b[16]} {b[15]} {b[14]} {b[13]} {b[12]} {b[11]} {b[10]} {b[9]} {b[8]} {b[7]} {b[6]} {b[5]} {b[4]} {b[3]} {b[2]} {b[1]} {b[0]}]]
+set_property is_loc_fixed true [get_ports [list  {b[31]} {b[30]} {b[29]} {b[28]} {b[27]} {b[26]} {b[25]} {b[24]} {b[23]} {b[22]} {b[21]} {b[20]} {b[19]} {b[18]} {b[17]} {b[16]} {b[15]} {b[14]} {b[13]} {b[12]} {b[11]} {b[10]} {b[9]} {b[8]} {b[7]} {b[6]} {b[5]} {b[4]} {b[3]} {b[2]} {b[1]} {b[0]}]]
+set_property is_loc_fixed true [get_ports [list  {b[31]} {b[30]} {b[29]} {b[28]} {b[27]} {b[26]} {b[25]} {b[24]} {b[23]} {b[22]} {b[21]} {b[20]} {b[19]} {b[18]} {b[17]} {b[16]} {b[15]} {b[14]} {b[13]} {b[12]} {b[11]} {b[10]} {b[9]} {b[8]} {b[7]} {b[6]} {b[5]} {b[4]} {b[3]} {b[2]} {b[1]} {b[0]}]]
+set_property is_loc_fixed true [get_ports [list  {a[31]} {a[30]} {a[29]} {a[28]} {a[27]} {a[26]} {a[25]} {a[24]} {a[23]} {a[22]} {a[21]} {a[20]} {a[19]} {a[18]} {a[17]} {a[16]} {a[15]} {a[14]} {a[13]} {a[12]} {a[11]} {a[10]} {a[9]} {a[8]} {a[7]} {a[6]} {a[5]} {a[4]} {a[3]} {a[2]} {a[1]} {a[0]}]]
+set_property is_loc_fixed true [get_ports [list  {a[31]} {a[30]} {a[29]} {a[28]} {a[27]} {a[26]} {a[25]} {a[24]} {a[23]} {a[22]} {a[21]} {a[20]} {a[19]} {a[18]} {a[17]} {a[16]} {a[15]} {a[14]} {a[13]} {a[12]} {a[11]} {a[10]} {a[9]} {a[8]} {a[7]} {a[6]} {a[5]} {a[4]} {a[3]} {a[2]} {a[1]} {a[0]}]]
+set_property is_loc_fixed true [get_ports [list  {a[31]} {a[30]} {a[29]} {a[28]} {a[27]} {a[26]} {a[25]} {a[24]} {a[23]} {a[22]} {a[21]} {a[20]} {a[19]} {a[18]} {a[17]} {a[16]} {a[15]} {a[14]} {a[13]} {a[12]} {a[11]} {a[10]} {a[9]} {a[8]} {a[7]} {a[6]} {a[5]} {a[4]} {a[3]} {a[2]} {a[1]} {a[0]}]]
+set_property is_loc_fixed true [get_ports [list  {b[31]} {b[30]} {b[29]} {b[28]} {b[27]} {b[26]} {b[25]} {b[24]} {b[23]} {b[22]} {b[21]} {b[20]} {b[19]} {b[18]} {b[17]} {b[16]} {b[15]} {b[14]} {b[13]} {b[12]} {b[11]} {b[10]} {b[9]} {b[8]} {b[7]} {b[6]} {b[5]} {b[4]} {b[3]} {b[2]} {b[1]} {b[0]}]]
+set_property package_pin "" [get_ports [list  {a[31]}]]
+set_property is_loc_fixed true [get_ports [list  {a[31]}]]
+set_property is_loc_fixed true [get_ports [list  {a[31]}]]
+set_property is_loc_fixed true [get_ports [list  {a[31]}]]
+close [ open C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.srcs/sources_1/new/DM.v w ]
+add_files C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.srcs/sources_1/new/DM.v
+update_compile_order -fileset sources_1
+set_property top DM [current_fileset]
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+close_design
+current_sim simulation_1
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+set_property top dm [current_fileset]
+update_compile_order -fileset sources_1
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.srcs/sim_1/new/DM_tb.v w ]
+add_files -fileset sim_1 C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.srcs/sim_1/new/DM_tb.v
+update_compile_order -fileset sim_1
+set_property top tb_dm [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+update_compile_order -fileset sim_1
+launch_simulation
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_dm' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj tb_dm_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.srcs/sources_1/new/DM.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dm
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.srcs/sim_1/new/DM_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_dm
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.sim/sim_1/behav/xsim'
+Vivado Simulator 2018.3
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2018.3/bin/unwrapped/win64.o/xelab.exe -wto 5243783e2c7e44fb98a7fef2fe06ba52 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_dm_behav xil_defaultlib.tb_dm xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.dm
+Compiling module xil_defaultlib.tb_dm
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_dm_behav
+
+****** Webtalk v2018.3 (64-bit)
+  **** SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+  **** IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+    ** Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+
+source C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.sim/sim_1/behav/xsim/xsim.dir/tb_dm_behav/webtalk/xsim_webtalk.tcl -notrace
+INFO: [Common 17-206] Exiting Webtalk at Sat Dec  5 15:04:59 2026...
+INFO: [USF-XSim-69] 'elaborate' step finished in '3' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_dm_behav -key {Behavioral:sim_1:Functional:tb_dm} -tclbatch {tb_dm.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+source tb_dm.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+$finish called at time : 62 ns : File "C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.srcs/sim_1/new/DM_tb.v" Line 6
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_dm_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:01 ; elapsed = 00:00:06 . Memory (MB): peak = 1874.402 ; gain = 0.000
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.runs/synth_1
+
+launch_runs synth_1 -jobs 4
+[Sat Dec  5 15:06:00 2026] Launched synth_1...
+Run output will be captured here: C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.runs/synth_1/runme.log
+open_run synth_1 -name synth_1
+Design is defaulting to impl run constrset: constrs_1
+Design is defaulting to synth run part: xc7a35tftg256-1
+INFO: [Netlist 29-17] Analyzing 32 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2018.3
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1874.402 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 32 instances were transformed.
+  RAM64X1S => RAM64X1S (RAMS64E): 32 instances
+
+close [ open C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.srcs/sources_1/new/Fetch.v w ]
+add_files C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.srcs/sources_1/new/Fetch.v
+update_compile_order -fileset sources_1
+close_design
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+set_property top Fetch [current_fileset]
+update_compile_order -fileset sources_1
+set_property top fetch [current_fileset]
+update_compile_order -fileset sources_1
+reset_run synth_1
+launch_runs synth_1 -jobs 4
+[Sat Dec  5 15:08:48 2026] Launched synth_1...
+Run output will be captured here: C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.runs/synth_1/runme.log
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.srcs/sim_1/new/Fetch_tb.v w ]
+add_files -fileset sim_1 C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.srcs/sim_1/new/Fetch_tb.v
+update_compile_order -fileset sim_1
+set_property top tb_regfile [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+update_compile_order -fileset sim_1
+launch_simulation
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_regfile' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj tb_regfile_vlog.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.sim/sim_1/behav/xsim'
+Vivado Simulator 2018.3
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2018.3/bin/unwrapped/win64.o/xelab.exe -wto 5243783e2c7e44fb98a7fef2fe06ba52 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_regfile_behav xil_defaultlib.tb_regfile xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_regfile_behav -key {Behavioral:sim_1:Functional:tb_regfile} -tclbatch {tb_regfile.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+source tb_regfile.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+$finish called at time : 52 ns : File "C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.srcs/sim_1/new/Regfile_tb.v" Line 8
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_regfile_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+set_property top tb_fetch [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+update_compile_order -fileset sim_1
+launch_simulation
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_fetch' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj tb_fetch_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.srcs/sources_1/new/Fetch.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fetch
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.srcs/sources_1/new/IM.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module im
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.srcs/sources_1/new/PC_Register.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module pc_reg
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.srcs/sim_1/new/Fetch_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_fetch
+INFO: [USF-XSim-69] 'compile' step finished in '2' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.sim/sim_1/behav/xsim'
+Vivado Simulator 2018.3
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2018.3/bin/unwrapped/win64.o/xelab.exe -wto 5243783e2c7e44fb98a7fef2fe06ba52 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_fetch_behav xil_defaultlib.tb_fetch xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.pc_reg
+Compiling module xil_defaultlib.im
+Compiling module xil_defaultlib.fetch
+Compiling module xil_defaultlib.tb_fetch
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_fetch_behav
+
+****** Webtalk v2018.3 (64-bit)
+  **** SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+  **** IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+    ** Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+
+source C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.sim/sim_1/behav/xsim/xsim.dir/tb_fetch_behav/webtalk/xsim_webtalk.tcl -notrace
+INFO: [Common 17-206] Exiting Webtalk at Sat Dec  5 15:11:28 2026...
+INFO: [USF-XSim-69] 'elaborate' step finished in '3' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_fetch_behav -key {Behavioral:sim_1:Functional:tb_fetch} -tclbatch {tb_fetch.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+source tb_fetch.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+$finish called at time : 72 ns : File "C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.srcs/sim_1/new/Fetch_tb.v" Line 5
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_fetch_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:01 ; elapsed = 00:00:06 . Memory (MB): peak = 1880.523 ; gain = 3.766
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+close [ open C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.srcs/sources_1/new/MIPS_Base.v w ]
+add_files C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.srcs/sources_1/new/MIPS_Base.v
+update_compile_order -fileset sources_1
+set_property top MIPS_Base [current_fileset]
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+set_property top fpga_top [current_fileset]
+update_compile_order -fileset sources_1
+reset_run synth_1
+launch_runs synth_1 -jobs 4
+[Sat Dec  5 15:15:52 2026] Launched synth_1...
+Run output will be captured here: C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.runs/synth_1/runme.log
+reset_run synth_1
+launch_runs synth_1 -jobs 4
+[Sat Dec  5 15:16:38 2026] Launched synth_1...
+Run output will be captured here: C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.runs/synth_1/runme.log
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.srcs/sim_1/new/MIPS_Base_tb.v w ]
+add_files -fileset sim_1 C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.srcs/sim_1/new/MIPS_Base_tb.v
+update_compile_order -fileset sim_1
+set_property top MIPS_Base_tb [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+update_compile_order -fileset sim_1
+update_compile_order -fileset sim_1
+set_property top tb_mips_base [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+update_compile_order -fileset sim_1
+launch_simulation
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_mips_base' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj tb_mips_base_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.srcs/sim_1/new/MIPS_Base_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_mips_base
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.sim/sim_1/behav/xsim'
+Vivado Simulator 2018.3
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2018.3/bin/unwrapped/win64.o/xelab.exe -wto 5243783e2c7e44fb98a7fef2fe06ba52 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_mips_base_behav xil_defaultlib.tb_mips_base xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+ERROR: [VRFC 10-2063] Module <mips_core> not found while processing module instance <dut> [C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.srcs/sim_1/new/MIPS_Base_tb.v:5]
+ERROR: [XSIM 43-3322] Static elaboration of top level Verilog design unit(s) in library work failed.
+INFO: [USF-XSim-69] 'elaborate' step finished in '1' seconds
+INFO: [USF-XSim-99] Step results log file:'C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.sim/sim_1/behav/xsim/elaborate.log'
+ERROR: [USF-XSim-62] 'elaborate' step failed with error(s). Please check the Tcl console output or 'C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.sim/sim_1/behav/xsim/elaborate.log' file for more information.
+ERROR: [Vivado 12-4473] Detected error while running simulation. Please correct the issue and retry this operation.
+ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.
+close [ open C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.srcs/sources_1/new/MIPS_Core.v w ]
+add_files C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.srcs/sources_1/new/MIPS_Core.v
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+reset_run synth_1
+launch_runs synth_1 -jobs 4
+[Sat Dec  5 15:23:38 2026] Launched synth_1...
+Run output will be captured here: C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.runs/synth_1/runme.log
+reset_run synth_1
+launch_runs synth_1 -jobs 4
+[Sat Dec  5 15:25:07 2026] Launched synth_1...
+Run output will be captured here: C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.runs/synth_1/runme.log
+reset_run synth_1
+launch_runs synth_1 -jobs 4
+[Sat Dec  5 15:26:02 2026] Launched synth_1...
+Run output will be captured here: C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.runs/synth_1/runme.log
+set_property top fpga_top [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+update_compile_order -fileset sim_1
+launch_simulation
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'fpga_top' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj fpga_top_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.srcs/sources_1/new/MIPS_Core.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module maindec
+INFO: [VRFC 10-311] analyzing module Aludec
+INFO: [VRFC 10-311] analyzing module mips_core
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.srcs/sources_1/new/MIPS_Base.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fpga_top
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.sim/sim_1/behav/xsim'
+Vivado Simulator 2018.3
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2018.3/bin/unwrapped/win64.o/xelab.exe -wto 5243783e2c7e44fb98a7fef2fe06ba52 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot fpga_top_behav xil_defaultlib.fpga_top xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.pc_reg
+Compiling module xil_defaultlib.im(EXT=1)
+Compiling module xil_defaultlib.fetch(EXT=1)
+Compiling module xil_defaultlib.maindec(EXT=1)
+Compiling module xil_defaultlib.Aludec
+Compiling module xil_defaultlib.regfile
+Compiling module xil_defaultlib.alu
+Compiling module xil_defaultlib.mips_core(EXT=1)
+Compiling module xil_defaultlib.fpga_top
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot fpga_top_behav
+
+****** Webtalk v2018.3 (64-bit)
+  **** SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+  **** IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+    ** Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+
+source C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.sim/sim_1/behav/xsim/xsim.dir/fpga_top_behav/webtalk/xsim_webtalk.tcl -notrace
+INFO: [Common 17-206] Exiting Webtalk at Sat Dec  5 15:26:59 2026...
+INFO: [USF-XSim-69] 'elaborate' step finished in '4' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "fpga_top_behav -key {Behavioral:sim_1:Functional:fpga_top} -tclbatch {fpga_top.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+source fpga_top.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'fpga_top_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:01 ; elapsed = 00:00:07 . Memory (MB): peak = 1931.602 ; gain = 3.211
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.runs/synth_1
+
+launch_runs synth_1 -jobs 4
+[Sat Dec  5 15:27:42 2026] Launched synth_1...
+Run output will be captured here: C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.runs/synth_1/runme.log
+open_run synth_1 -name synth_1
+Design is defaulting to impl run constrset: constrs_1
+Design is defaulting to synth run part: xc7a35tftg256-1
+INFO: [Netlist 29-17] Analyzing 181 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2018.3
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1943.465 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+close_design
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+close_sim
+ERROR: [Simulator 45-6] No active Vivado Simulator simulation.  To use this command you must first start a simulation using Vivado Simulator.
+set_property top tb_mips_base [get_filesets sim_1]
+set_property xsim.simulate.runtime {200ns} [get_filesets sim_1]
+update_compile_order -fileset sim_1
+INFO: [Vivado 12-3458] The update_compile_order command is not intended for use in the GUI, where compile order updates occur based on project changes and the hierarchy update settings. No update performed.
+launch_simulation
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_mips_base' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj tb_mips_base_vlog.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.sim/sim_1/behav/xsim'
+Vivado Simulator 2018.3
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2018.3/bin/unwrapped/win64.o/xelab.exe -wto 5243783e2c7e44fb98a7fef2fe06ba52 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_mips_base_behav xil_defaultlib.tb_mips_base xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.pc_reg
+Compiling module xil_defaultlib.im
+Compiling module xil_defaultlib.fetch
+Compiling module xil_defaultlib.maindec
+Compiling module xil_defaultlib.Aludec
+Compiling module xil_defaultlib.regfile
+Compiling module xil_defaultlib.alu
+Compiling module xil_defaultlib.mips_core
+Compiling module xil_defaultlib.tb_mips_base
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_mips_base_behav
+
+****** Webtalk v2018.3 (64-bit)
+  **** SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+  **** IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+    ** Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+
+source C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.sim/sim_1/behav/xsim/xsim.dir/tb_mips_base_behav/webtalk/xsim_webtalk.tcl -notrace
+INFO: [Common 17-206] Exiting Webtalk at Sat Dec  5 15:34:31 2026...
+INFO: [USF-XSim-69] 'elaborate' step finished in '3' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_mips_base_behav -key {Behavioral:sim_1:Functional:tb_mips_base} -tclbatch {tb_mips_base.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2018.3
+Time resolution is 1 ps
+source tb_mips_base.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 200ns
+BASE PASS
+$finish called at time : 61 ns : File "C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.srcs/sim_1/new/MIPS_Base_tb.v" Line 10
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_mips_base_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 200ns
+launch_simulation: Time (s): cpu = 00:00:03 ; elapsed = 00:00:07 . Memory (MB): peak = 1971.992 ; gain = 0.000
+update_compile_order -fileset sim_1
+reset_run synth_1
+WARNING: [Vivado 12-1017] Problems encountered:
+1. Failed to delete one or more files in run directory C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.runs/synth_1
+
+launch_runs synth_1 -jobs 4
+[Sat Dec  5 15:35:50 2026] Launched synth_1...
+Run output will be captured here: C:/Users/lenovo/Desktop/VivadoProject/MIPS_Stage01/MIPS_Stage01.runs/synth_1/runme.log
+open_run synth_1 -name synth_1
+Design is defaulting to impl run constrset: constrs_1
+Design is defaulting to synth run part: xc7a35tftg256-1
+INFO: [Netlist 29-17] Analyzing 181 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2018.3
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1971.992 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+close_design
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+exit
+INFO: [Common 17-206] Exiting Vivado at Sat Dec  5 15:38:37 2026...
