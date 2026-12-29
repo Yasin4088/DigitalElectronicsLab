@@ -1,0 +1,1 @@
+-wto "9960dffaa7e04884bbd44beb677314c1" --incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "unisims_ver" -L "unimacro_ver" -L "secureip" --snapshot "mips_calc_tb_behav" "xil_defaultlib.mips_calc_tb" "xil_defaultlib.glbl" -log "elaborate.log" 

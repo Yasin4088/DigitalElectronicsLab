@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="synth_1" LaunchPart="xc7a35tftg256-1" LaunchTime="1798186643">
+  <File Type="PA-TCL" Name="mips_calc_top.tcl"/>
+  <File Type="RDS-PROPCONSTRS" Name="mips_calc_top_drc_synth.rpt"/>
+  <File Type="REPORTS-TCL" Name="mips_calc_top_reports.tcl"/>
+  <File Type="RDS-RDS" Name="mips_calc_top.vds"/>
+  <File Type="RDS-UTIL" Name="mips_calc_top_utilization_synth.rpt"/>
+  <File Type="RDS-UTIL-PB" Name="mips_calc_top_utilization_synth.pb"/>
+  <File Type="RDS-DCP" Name="mips_calc_top.dcp"/>
+  <File Type="VDS-TIMINGSUMMARY" Name="mips_calc_top_timing_summary_synth.rpt"/>
+  <File Type="VDS-TIMING-PB" Name="mips_calc_top_timing_summary_synth.pb"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/imports/rtl/PC.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../MIPS/software_calc/rtl/PC.v"/>
+        <Attr Name="ImportTime" Val="1798120693"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/rtl/mips_para.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../MIPS/software_calc/rtl/mips_para.v"/>
+        <Attr Name="ImportTime" Val="1798120693"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/rtl/alu.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../MIPS/software_calc/rtl/alu.v"/>
+        <Attr Name="ImportTime" Val="1798120693"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/rtl/aluop.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../MIPS/software_calc/rtl/aluop.v"/>
+        <Attr Name="ImportTime" Val="1798120693"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/rtl/arctangent.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../MIPS/software_calc/rtl/arctangent.v"/>
+        <Attr Name="ImportTime" Val="1798120693"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/rtl/calc_io.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../MIPS/software_calc/rtl/calc_io.v"/>
+        <Attr Name="ImportTime" Val="1798120693"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/rtl/otcontroller_para.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../MIPS/software_calc/rtl/otcontroller_para.v"/>
+        <Attr Name="ImportTime" Val="1798120693"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/rtl/controller.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../MIPS/software_calc/rtl/controller.v"/>
+        <Attr Name="ImportTime" Val="1798120693"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/rtl/cosine.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../MIPS/software_calc/rtl/cosine.v"/>
+        <Attr Name="ImportTime" Val="1798120693"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/rtl/divide.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../MIPS/software_calc/rtl/divide.v"/>
+        <Attr Name="ImportTime" Val="1798120693"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/rtl/dmem_calc.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../MIPS/software_calc/rtl/dmem_calc.v"/>
+        <Attr Name="ImportTime" Val="1798120693"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/rtl/exponential.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../MIPS/software_calc/rtl/exponential.v"/>
+        <Attr Name="ImportTime" Val="1798120693"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/rtl/imem_calc.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../MIPS/software_calc/rtl/imem_calc.v"/>
+        <Attr Name="ImportTime" Val="1798120693"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/rtl/keypad_fifo.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../MIPS/software_calc/rtl/keypad_fifo.v"/>
+        <Attr Name="ImportTime" Val="1798120693"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/rtl/logarithm.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../MIPS/software_calc/rtl/logarithm.v"/>
+        <Attr Name="ImportTime" Val="1798120693"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/rtl/maindec.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../MIPS/software_calc/rtl/maindec.v"/>
+        <Attr Name="ImportTime" Val="1798120693"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/rtl/mips_calc_core.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../MIPS/software_calc/rtl/mips_calc_core.v"/>
+        <Attr Name="ImportTime" Val="1798120693"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/rtl/multiply.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../MIPS/software_calc/rtl/multiply.v"/>
+        <Attr Name="ImportTime" Val="1798120693"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/rtl/mux2.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../MIPS/software_calc/rtl/mux2.v"/>
+        <Attr Name="ImportTime" Val="1798120693"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/rtl/otalu.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../MIPS/software_calc/rtl/otalu.v"/>
+        <Attr Name="ImportTime" Val="1798120693"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/rtl/otcontroller.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../MIPS/software_calc/rtl/otcontroller.v"/>
+        <Attr Name="ImportTime" Val="1798120693"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/rtl/regfile.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../MIPS/software_calc/rtl/regfile.v"/>
+        <Attr Name="ImportTime" Val="1798120693"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/rtl/signextend.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../MIPS/software_calc/rtl/signextend.v"/>
+        <Attr Name="ImportTime" Val="1798120693"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/rtl/sine.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../MIPS/software_calc/rtl/sine.v"/>
+        <Attr Name="ImportTime" Val="1798120693"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/rtl/squareroot.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../MIPS/software_calc/rtl/squareroot.v"/>
+        <Attr Name="ImportTime" Val="1798120693"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/rtl/mips_calc_top.v">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../MIPS/software_calc/rtl/mips_calc_top.v"/>
+        <Attr Name="ImportTime" Val="1798120693"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="mips_calc_top"/>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PSRCDIR/constrs_1/imports/xdc/mips_calc_top.xdc">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../MIPS/software_calc/xdc/mips_calc_top.xdc"/>
+        <Attr Name="ImportTime" Val="1798120693"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1">
+    <Filter Type="Utils"/>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2018">
+      <Desc>Vivado Synthesis Defaults</Desc>
+    </StratHandle>
+    <Step Id="synth_design"/>
+  </Strategy>
+</GenRun>
